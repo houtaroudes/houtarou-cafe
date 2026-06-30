@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — Houtarou Cafe</title>
+  <meta name="description" content="A look inside Houtarou Cafe — placeholder gallery, ready for real photography.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container site-header__bar">
+      <a href="index.html" class="wordmark">Houtarou Cafe<span>Coffee &amp; quiet</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" aria-label="Primary">
+        <div class="container">
+          <ul class="site-nav__list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="story.html">Story</a></li>
+            <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-tight">
+      <div class="container">
+        <span class="eyebrow">Gallery</span>
+        <h1 style="font-size:clamp(2rem,5vw,3rem);">A look inside.</h1>
+        <p class="lede mt-2">This is give you a vibe, cozy, relax, and more!.</p>
+      </div>
+    </section>
+
+    <section class="section-divider">
+      <div class="container">
+        <!--
+          Gallery placeholders: every tile below is plain markup + CSS,
+          no image files are loaded. To use a real photo, replace the
+          <div class="gallery-item ..."> with:
+            <figure class="gallery-item">
+              <img src="your-photo.jpg" alt="Description of the photo">
+            </figure>
+          and remove the tonal variant class (--a / --b / --c).
+        -->
+        <div class="gallery-grid">
+
+          <figure class="gallery-item gallery-item--a">
+            <figcaption class="gallery-item__label">
+              <span>Interior</span><span class="gallery-item__index">01</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <figcaption class="gallery-item__label">
+              <span>Counter</span><span class="gallery-item__index">02</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item gallery-item--b">
+            <figcaption class="gallery-item__label">
+              <span>Pour over</span><span class="gallery-item__index">03</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item gallery-item--c">
+            <figcaption class="gallery-item__label">
+              <span>Beans</span><span class="gallery-item__index">04</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <figcaption class="gallery-item__label">
+              <span>Window seat</span><span class="gallery-item__index">05</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item gallery-item--a">
+            <figcaption class="gallery-item__label">
+              <span>Pastry case</span><span class="gallery-item__index">06</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item gallery-item--b">
+            <figcaption class="gallery-item__label">
+              <span>Latte art</span><span class="gallery-item__index">07</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item gallery-item--c">
+            <figcaption class="gallery-item__label">
+              <span>Back room</span><span class="gallery-item__index">08</span>
+            </figcaption>
+          </figure>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Houtarou Cafe</h4>
+          <p class="measure mono" style="font-size:0.85rem;">St. Joseph Vill<br>
+            San Pedro City, Laguna, Philippines</p>
+        </div>
+        <div>
+          <h4>Site</h4>
+          <a href="index.html">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="story.html">Story</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="events.html">Events</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div>
+          <h4>Hours (12hrs)</h4>
+          <p class="mono" style="font-size:0.85rem;">Mon–Fri 4:00pm–2:00am<br>Sat–Sun 07:00am–6:00pm</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Houtarou Cafe</span>
+        <span>Static site — no tracking, no backend</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

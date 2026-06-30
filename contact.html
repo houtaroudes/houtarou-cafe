@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Reservations — Houtarou Cafe</title>
+  <meta name="description" content="Address, hours, map, contact form, and table reservations for Houtarou Cafe.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container site-header__bar">
+      <a href="index.html" class="wordmark">Houtarou Cafe<span>Coffee &amp; quiet</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" aria-label="Primary">
+        <div class="container">
+          <ul class="site-nav__list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="story.html">Story</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-tight">
+      <div class="container">
+        <span class="eyebrow">Visit us</span>
+        <h1 style="font-size:clamp(2rem,5vw,3rem);">Contact &amp; reservations.</h1>
+        <p class="lede mt-2">Check the details below.</p>
+      </div>
+    </section>
+
+    <!-- ============ ADDRESS / HOURS / MAP ============ -->
+    <section class="section-divider">
+      <div class="container">
+        <div class="grid grid-2">
+          <div>
+            <dl class="info-list">
+              <div>
+                <dt>Address</dt>
+                <dd class="measure">St. Joseph Vill, San Pedro City,<br>Laguna,
+                  Philippines</dd>
+              </div>
+              <div>
+                <dt>Hours</dt>
+                <dd class="mono">Mon–Fri 4:00pm–2:00am<br>Sat–Sun 07:00am–6:00pm</dd>
+              </div>
+              <div>
+                <dt>Phone</dt>
+                <dd class="mono">+639 914 629 549</dd>
+              </div>
+              <div>
+                <dt>Email</dt>
+                <dd class="mono">houtaroudes@gmail.com</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div>
+            <!--
+              Map placeholder: this embeds a generic Google Maps view using
+              a text query, which needs no API key. Replace the address in
+              the q= parameter below with the cafe's real address once known.
+            -->
+            <div class="map-frame">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d55725.74253334825!2d120.99996686525283!3d14.348019828857984!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397d0d6c63526c5%3A0xd6e9ae89984e851e!2sSan%20Pedro%2C%20Laguna!5e1!3m2!1sen!2sph!4v1782803242179!5m2!1sen!2sph"
+                title="St. Joseph Vill, San Pedro City, Laguna, Philippines"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+            <p class="form-note">Map placeholder — swap the query in the iframe <code>src</code>
+              for the cafe's real address.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RESERVATIONS ============ -->
+    <section class="section-divider" id="reserve">
+      <div class="container">
+        <div class="grid grid-2">
+          <div>
+            <span class="eyebrow">Reservations</span>
+            <h2>Reserve a table</h2>
+            <p class="measure mt-2">This form is a placeholder: submitting it shows an
+              on-page confirmation only, built entirely in the browser. No table is actually
+              held yet, and nothing is sent to the cafe until a real booking system is
+              connected.</p>
+            <p class="form-note mt-2"><span class="badge">Placeholder</span> See the
+              <code>// TODO</code> comment in <code>script.js</code> for where a real
+              reservation backend would be wired in.</p>
+          </div>
+
+          <div>
+            <!-- TODO: connect to real reservation backend. -->
+            <form data-reservation-form novalidate>
+              <div class="field">
+                <label for="res-name">Name</label>
+                <input type="text" id="res-name" name="name" required autocomplete="name">
+              </div>
+
+              <div class="field-row field-row--3">
+                <div class="field">
+                  <label for="res-date">Date</label>
+                  <input type="date" id="res-date" name="date" required>
+                </div>
+                <div class="field">
+                  <label for="res-time">Time</label>
+                  <input type="time" id="res-time" name="time" required>
+                </div>
+                <div class="field">
+                  <label for="res-party">Party size</label>
+                  <input type="number" id="res-party" name="party" min="1" max="20"
+                    step="1" required>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Request reservation</button>
+
+              <div class="confirm-box" data-reservation-confirm aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT FORM ============ -->
+    <section class="section-divider">
+      <div class="container">
+        <div class="grid grid-2">
+          <div>
+            <span class="eyebrow">General questions</span>
+            <h2>Send a message</h2>
+            <p class="measure mt-2">This form opens your email client with the message
+              pre-filled — there's no backend or mailing service behind it.</p>
+          </div>
+
+          <div>
+            <form data-contact-form>
+              <div class="field">
+                <label for="contact-name">Name</label>
+                <input type="text" id="contact-name" name="name" required autocomplete="name">
+              </div>
+              <div class="field">
+                <label for="contact-email">Email</label>
+                <input type="email" id="contact-email" name="email" required autocomplete="email">
+              </div>
+              <div class="field">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" required></textarea>
+              </div>
+              <button type="submit" class="btn">Send via email</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Houtarou Cafe</h4>
+          <p class="measure mono" style="font-size:0.85rem;">St. Joseph Vill<br>
+            San Pedro City, Laguna, Philippines</p>
+        </div>
+        <div>
+          <h4>Site</h4>
+          <a href="index.html">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="story.html">Story</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="events.html">Events</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div>
+          <h4>Hours (placeholder)</h4>
+          <p class="mono" style="font-size:0.85rem;">Mon–Fri 4:00pm–2:00am<br>Sat–Sun 07:00am–6:00pm</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Houtarou Cafe</span>
+        <span>Static site — no tracking, no backend</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

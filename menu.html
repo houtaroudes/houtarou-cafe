@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu — Houtarou Cafe</title>
+  <meta name="description" content="Coffee, tea, and pastry menu for Houtarou Cafe, with a client-side ordering cart.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container site-header__bar">
+      <a href="index.html" class="wordmark">Houtarou Cafe<span>Coffee &amp; quiet</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" aria-label="Primary">
+        <div class="container">
+          <ul class="site-nav__list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html" aria-current="page">Menu</a></li>
+            <li><a href="story.html">Story</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="section-tight">
+      <div class="container">
+        <span class="eyebrow">The menu</span>
+        <h1 style="font-size:clamp(2rem,5vw,3rem);">Coffee, tea,<br>and a short list of food.</h1>
+        <p class="lede mt-2">Prices are budget friendly!</p>
+        <p class="form-note mt-2">
+          <span class="badge">Order?</span>
+          Here's the list of the products we made!
+        </p>
+      </div>
+    </section>
+
+    <section class="section-divider" style="padding-top: var(--sp-5);">
+      <div class="container">
+        <div class="grid" style="grid-template-columns: 1fr; gap: var(--sp-6);">
+          <div style="display:grid; gap: var(--sp-6); grid-template-columns: 1fr;">
+
+            <!-- ============ COFFEE ============ -->
+            <div class="menu-category">
+              <span class="eyebrow">Coffee</span>
+              <h2 class="mt-0">Brewed to order</h2>
+
+              <div class="menu-item" data-id="pour-over" data-name="Pour Over" data-price="180">
+                <div class="menu-item__main">
+                  <div class="menu-item__name">Pour Over</div>
+                  <p class="menu-item__desc">Rotating single-origin, brewed by hand. Ask the
+                    counter what's on today.</p>
+                </div>
+                <div class="menu-item__price">₱180</div>
+                <div class="menu-item__add">
+                  <div class="qty">
+                    <button type="button" data-qty-minus aria-label="Decrease quantity">−</button>
+                    <span class="qty__value">0</span>
+                    <button type="button" data-qty-plus aria-label="Increase quantity">+</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="menu-item" data-id="espresso" data-name="Espresso" data-price="120">
+                <div class="menu-item__main">
+                  <div class="menu-item__name">Espresso</div>
+                  <p class="menu-item__desc">Double shot, served short. Pulled fresh per
+                    order.</p>
+                </div>
+                <div class="menu-item__price">₱120</div>
+                <div class="menu-item__add">
+                  <div class="qty">
+                    <button type="button" data-qty-minus aria-label="Decrease quantity">−</button>
+                    <span class="qty__value">0</span>
+                    <button type="button" data-qty-plus aria-label="Increase quantity">+</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="menu-item" data-id="cappuccino" data-name="Cappuccino" data-price="160">
+                <div class="menu-item__main">
+                  <div class="menu-item__name">Cappuccino</div>
+                  <p class="menu-item__desc">Equal parts espresso, steamed milk, and foam.</p>
+                </div>
+                <div class="menu-item__price">₱160</div>
+                <div class="menu-item__add">
+                  <div class="qty">
+                    <button type="button" data-qty-minus aria-label="Decrease quantity">−</button>
+                    <span class="qty__value">0</span>
+                    <button type="button" data-qty-plus aria-label="Increase quantity">+</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="menu-item" data-id="americano" data-name="Americano" data-price="140">
+                <div class="menu-item__main">
+                  <div class="menu-item__name">Americano</div>
+                  <p class="menu-item__desc">Espresso lengthened with hot water. Light and
+                    clean.</p>
+                </div>
+                <div class="menu-item__price">₱140</div>
+                <div class="menu-item__add">
+                  <div class="qty">
+                    <button type="button" data-qty-minus aria-label="Decrease quantity">−</button>
+                    <span class="qty__value">0</span>
+                    <button type="button" data-qty-plus aria-label="Increase quantity">+</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="menu-item" data-id="cold-brew" data-name="Cold Brew" data-price="170">
+                <div class="menu-item__main">
+                  <div class="menu-item__name">Cold Brew</div>
+                  <p class="menu-item__desc">Steeped 18 hours, served over ice, no dilution.</p>
+                </div>
+                <div class="menu-item__price">₱170</div>
+                <div class="menu-item__add">
+                  <div class="qty">
+                    <button type="button" data-qty-minus aria-label="Decrease quantity">−</button>
+                    <span class="qty__value">0</span>
+                    <button type="button" data-qty-plus aria-label="Increase quantity">+</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ============ TEA ============ -->
+            <div class="menu-category">
+              <span class="eyebrow">Tea</span>
+              <h2 class="mt-0">Loose leaf, steeped fresh</h2>
+
+              <div class="menu-item" data-id="sencha" data-name="Sencha" data-price="140">
+                <div class="menu-item__main">
+                  <div class="menu-item__name">Sencha</div>
+                  <p class="menu-item__desc">Grassy, light-bodied Japanese green tea.</p>
+                </div>
+                <div class="menu-item__price">₱140</div>
+                <div class="menu-item__add">
+                  <div class="qty">
+                    <button type="button" data-qty-minus aria-label="Decrease quantity">−</button>
+                    <span class="qty__value">0</span>
+                    <button type="button" data-qty-plus aria-label="Increase quantity">+</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="menu-item" data-id="chamomile" data-name="Chamomile" data-price="130">
+                <div class="menu-item__main">
+                  <div class="menu-item__name">Chamomile</div>
+                  <p class="menu-item__desc">Caffeine-free, floral, served with honey on the
+                    side.</p>
+                </div>
+                <div class="menu-item__price">₱130</div>
+                <div class="menu-item__add">
+                  <div class="qty">
+                    <button type="button" data-qty-minus aria-label="Decrease quantity">−</button>
+                    <span class="qty__value">0</span>
+                    <button type="button" data-qty-plus aria-label="Increase quantity">+</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="menu-item" data-id="black-tea" data-name="Black Tea" data-price="130">
+                <div class="menu-item__main">
+                  <div class="menu-item__name">Black Tea</div>
+                  <p class="menu-item__desc">A straightforward, full-bodied blend.</p>
+                </div>
+                <div class="menu-item__price">₱130</div>
+                <div class="menu-item__add">
+                  <div class="qty">
+                    <button type="button" data-qty-minus aria-label="Decrease quantity">−</button>
+                    <span class="qty__value">0</span>
+                    <button type="button" data-qty-plus aria-label="Increase quantity">+</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ============ PASTRIES & LIGHT BITES ============ -->
+            <div class="menu-category">
+              <span class="eyebrow">Pastries &amp; light bites</span>
+              <h2 class="mt-0">Baked daily, kept short on purpose</h2>
+
+              <div class="menu-item" data-id="croissant" data-name="Butter Croissant" data-price="110">
+                <div class="menu-item__main">
+                  <div class="menu-item__name">Butter Croissant</div>
+                  <p class="menu-item__desc">Laminated in-house, baked each morning.</p>
+                </div>
+                <div class="menu-item__price">₱110</div>
+                <div class="menu-item__add">
+                  <div class="qty">
+                    <button type="button" data-qty-minus aria-label="Decrease quantity">−</button>
+                    <span class="qty__value">0</span>
+                    <button type="button" data-qty-plus aria-label="Increase quantity">+</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="menu-item" data-id="banana-bread" data-name="Banana Bread" data-price="120">
+                <div class="menu-item__main">
+                  <div class="menu-item__name">Banana Bread</div>
+                  <p class="menu-item__desc">Dense, lightly spiced, served warm on request.</p>
+                </div>
+                <div class="menu-item__price">₱120</div>
+                <div class="menu-item__add">
+                  <div class="qty">
+                    <button type="button" data-qty-minus aria-label="Decrease quantity">−</button>
+                    <span class="qty__value">0</span>
+                    <button type="button" data-qty-plus aria-label="Increase quantity">+</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="menu-item" data-id="biscotti" data-name="Almond Biscotti" data-price="90">
+                <div class="menu-item__main">
+                  <div class="menu-item__name">Almond Biscotti</div>
+                  <p class="menu-item__desc">Twice-baked, meant for dunking.</p>
+                </div>
+                <div class="menu-item__price">₱90</div>
+                <div class="menu-item__add">
+                  <div class="qty">
+                    <button type="button" data-qty-minus aria-label="Decrease quantity">−</button>
+                    <span class="qty__value">0</span>
+                    <button type="button" data-qty-plus aria-label="Increase quantity">+</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="menu-item" data-id="avocado-toast" data-name="Avocado Toast" data-price="220">
+                <div class="menu-item__main">
+                  <div class="menu-item__name">Avocado Toast</div>
+                  <p class="menu-item__desc">Sourdough, smashed avocado, chili flake, flaky
+                    salt.</p>
+                </div>
+                <div class="menu-item__price">₱220</div>
+                <div class="menu-item__add">
+                  <div class="qty">
+                    <button type="button" data-qty-minus aria-label="Decrease quantity">−</button>
+                    <span class="qty__value">0</span>
+                    <button type="button" data-qty-plus aria-label="Increase quantity">+</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CART ============ -->
+    <section class="section-divider">
+      <div class="container">
+        <div style="max-width: 420px;">
+          <div class="cart" aria-live="polite">
+            <div class="cart__title">
+              <h3 style="margin:0;">Your order</h3>
+              <span class="badge"><span data-cart-count>0</span> item(s)</span>
+            </div>
+
+            <p class="cart__empty" data-cart-empty>Nothing added yet — use the + steppers
+              next to any item.</p>
+
+            <ul class="cart__list" data-cart-list style="display:none;"></ul>
+
+            <div class="cart__total">
+              <span>Total</span>
+              <span data-cart-total>₱0.00</span>
+            </div>
+
+            <button type="button" class="btn btn-primary" style="width:100%;"
+              data-cart-submit disabled>
+              Submit order via email
+            </button>
+
+            <p class="cart__note">
+              <span class="badge">This is email request only</span><br>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Houtarou Cafe</h4>
+          <p class="measure mono" style="font-size:0.85rem;">123 Placeholder Street<br>
+            Quezon City, Philippines</p>
+        </div>
+        <div>
+          <h4>Site</h4>
+          <a href="index.html">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="story.html">Story</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="events.html">Events</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div>
+          <h4>Hours (placeholder)</h4>
+          <p class="mono" style="font-size:0.85rem;">Mon–Fri 06:30–18:00<br>Sat–Sun 07:00–17:00</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Houtarou Cafe</span>
+        <span>Static site — no tracking, no backend</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
